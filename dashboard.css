@@ -1,0 +1,342 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Arial,sans-serif;
+}
+
+
+body{
+
+    display:flex;
+    background:#050b18;
+    color:white;
+    min-height:100vh;
+
+}
+
+
+/* =========================
+   SIDEBAR
+========================= */
+
+
+.sidebar{
+
+    width:260px;
+    min-height:100vh;
+    background:#081426;
+    padding:25px;
+    border-right:1px solid #1c477d;
+
+}
+
+
+.sidebar h2{
+
+    color:#4da6ff;
+    text-align:center;
+    font-size:24px;
+    margin-bottom:10px;
+
+}
+
+
+.sidebar p{
+
+    color:#9fb4d8;
+    text-align:center;
+
+}
+
+
+
+.sidebar ul{
+
+    list-style:none;
+    margin-top:40px;
+
+}
+
+
+
+.sidebar ul li{
+
+    padding:15px;
+    margin:12px 0;
+    background:#10294d;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+
+}
+
+
+
+.sidebar ul li:hover{
+
+    background:#146cff;
+
+}
+
+
+
+.sidebar ul li a{
+
+    color:white;
+    text-decoration:none;
+    display:block;
+
+}
+
+
+
+/* =========================
+MAIN CONTENT
+========================= */
+
+
+.main{
+
+    flex:1;
+    padding:35px;
+
+}
+
+
+
+.header{
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+
+}
+
+
+
+.header h1{
+
+    color:#4da6ff;
+    letter-spacing:2px;
+
+}
+
+
+
+.profile{
+
+    background:#5b1010;
+    border:1px solid red;
+    color:#ff8a8a;
+    padding:12px 25px;
+    border-radius:20px;
+    font-weight:bold;
+
+}
+
+
+
+/* =========================
+CARDS
+========================= */
+
+
+.cards{
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+    gap:25px;
+
+}
+
+
+
+.card{
+
+    background:#0c1930;
+    border:1px solid #1c477d;
+    padding:30px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 0 20px rgba(0,120,255,0.15);
+    transition:0.3s;
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-8px);
+    box-shadow:0 0 25px rgba(0,120,255,0.35);
+
+}
+
+
+
+.card h3{
+
+    color:#8aa4c7;
+    margin-bottom:15px;
+
+}
+
+
+
+.card h2{
+
+    color:#4da6ff;
+    font-size:35px;
+
+}
+
+
+
+
+/* =========================
+SECTION BOX
+========================= */
+
+
+.section{
+
+    margin-top:35px;
+
+}
+
+
+
+.section h2{
+
+    color:#4da6ff;
+    margin-bottom:15px;
+
+}
+
+
+
+.box{
+
+    background:#0c1930;
+    border:1px solid #1c477d;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 0 15px rgba(0,120,255,0.15);
+
+}
+
+
+
+.box p{
+
+    color:#c7d5eb;
+    line-height:1.8;
+
+}
+
+
+
+/* =========================
+AI CHAT
+========================= */
+
+
+.chat-input{
+
+    width:80%;
+    padding:15px;
+    background:#101f3b;
+    color:white;
+    border:1px solid #2780ff;
+    border-radius:10px;
+    font-size:16px;
+
+}
+
+
+
+.send-btn{
+
+    padding:15px 25px;
+    background:#146cff;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    margin-left:10px;
+
+}
+
+
+
+.send-btn:hover{
+
+    background:#4da6ff;
+
+}
+
+
+
+/* =========================
+ACTIVITY LIST
+========================= */
+
+
+.box ul{
+
+    list-style:none;
+
+}
+
+
+
+.box ul li{
+
+    padding:15px;
+    border-bottom:1px solid #23466d;
+    color:#d7e3f5;
+
+}
+
+
+
+.box ul li:last-child{
+
+    border:none;
+
+}
+
+
+
+
+/* =========================
+RESPONSIVE
+========================= */
+
+
+@media(max-width:900px){
+
+.sidebar{
+
+    width:100%;
+    min-height:auto;
+
+}
+
+
+body{
+
+    flex-direction:column;
+
+}
+
+
+.cards{
+
+    grid-template-columns:1fr;
+
+}
+
+}

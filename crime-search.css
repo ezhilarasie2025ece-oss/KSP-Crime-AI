@@ -1,0 +1,363 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI', Arial, sans-serif;
+}
+
+
+body{
+
+    background:#050b18;
+    color:white;
+    min-height:100vh;
+    padding:30px;
+
+}
+
+
+
+
+.container{
+
+    max-width:1200px;
+    margin:auto;
+
+}
+
+
+
+
+
+
+/* Header */
+
+.search-header{
+
+    text-align:center;
+    margin-bottom:35px;
+
+}
+
+
+.search-header h1{
+
+    color:#4da6ff;
+    font-size:34px;
+    letter-spacing:2px;
+
+}
+
+
+
+.search-header p{
+
+    margin-top:15px;
+    font-size:22px;
+    color:white;
+
+}
+
+
+
+.search-header span{
+
+    color:#9fb4d8;
+    font-size:16px;
+
+}
+
+
+
+
+
+
+
+/* Search Card */
+
+
+.search-card{
+
+    background:#0c1930;
+    padding:35px;
+    border-radius:20px;
+    border:1px solid #1c477d;
+
+    display:grid;
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+
+    box-shadow:0 0 25px rgba(0,120,255,0.2);
+
+}
+
+
+
+
+
+
+
+.input-box{
+
+    display:flex;
+    flex-direction:column;
+
+}
+
+
+
+.input-box label{
+
+    color:#4da6ff;
+    font-size:16px;
+    font-weight:bold;
+    margin-bottom:8px;
+
+}
+
+
+
+
+.input-box input,
+.input-box select{
+
+
+    background:#101f3b;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:12px;
+
+    border:1px solid #2780ff;
+
+    font-size:16px;
+
+}
+
+
+
+
+
+.input-box select option{
+
+    background:#101f3b;
+    color:white;
+
+}
+
+
+
+
+
+
+
+.search-card button{
+
+
+    grid-column:span 2;
+
+    padding:18px;
+
+    background:#146cff;
+
+    color:white;
+
+    border:none;
+
+    border-radius:15px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+
+}
+
+
+
+.search-card button:hover{
+
+    background:#084ec7;
+
+}
+
+
+
+
+
+
+
+
+
+/* Crime Records */
+
+
+.table-box{
+
+
+    margin-top:35px;
+
+    background:#0c1930;
+
+    padding:30px;
+
+    border-radius:20px;
+
+    border:1px solid #1c477d;
+
+    box-shadow:0 0 20px rgba(0,120,255,0.15);
+
+
+}
+
+
+
+.table-box h2{
+
+    color:#4da6ff;
+
+    margin-bottom:20px;
+
+}
+
+
+
+
+
+
+table{
+
+    width:100%;
+
+    border-collapse:collapse;
+
+}
+
+
+
+
+
+table th{
+
+
+    background:#12356b;
+
+    color:white;
+
+    padding:15px;
+
+}
+
+
+
+
+
+table td{
+
+
+    padding:15px;
+
+    text-align:center;
+
+    border-bottom:1px solid #243b60;
+
+    color:#d8e5ff;
+
+
+}
+
+
+
+
+table tr:hover{
+
+    background:#10294d;
+
+}
+
+
+
+
+
+
+
+/* AI Box */
+
+
+.ai-box{
+
+
+    margin-top:30px;
+
+    background:#0c1930;
+
+    border:1px solid #1c477d;
+
+    padding:25px;
+
+    border-radius:20px;
+
+    box-shadow:0 0 20px rgba(0,120,255,0.15);
+
+
+}
+
+
+
+.ai-box h2{
+
+    color:#4da6ff;
+
+}
+
+
+
+.ai-box p{
+
+    margin-top:15px;
+
+    color:#c7d5eb;
+
+    font-size:17px;
+
+}
+
+
+
+
+
+
+
+/* Mobile */
+
+
+@media(max-width:800px){
+
+
+.search-card{
+
+    grid-template-columns:1fr;
+
+}
+
+
+.search-card button{
+
+    grid-column:1;
+
+}
+
+
+table{
+
+    font-size:12px;
+
+}
+
+
+}

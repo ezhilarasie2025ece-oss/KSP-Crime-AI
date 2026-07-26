@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KSP Crime AI - Settings</title>
+
+<link rel="stylesheet" href="settings.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>⚙ KSP Crime AI Settings</h1>
+
+
+
+<!-- Admin Details -->
+
+<div class="settings-card">
+
+<h2>👮 Admin Details</h2>
+
+<p><b>Name:</b> Police Admin</p>
+
+<p><b>Role:</b> Investigation Officer</p>
+
+<p><b>Department:</b> Bengaluru Crime Branch</p>
+
+<p><b>Access Level:</b> High Security</p>
+
+
+</div>
+
+
+
+
+
+<!-- Change Password -->
+
+<div class="settings-card">
+
+
+<h2>🔐 Change Password</h2>
+
+
+<input type="password" placeholder="Current Password">
+
+
+<input type="password" placeholder="New Password">
+
+
+<input type="password" placeholder="Confirm Password">
+
+
+<button>
+Update Password
+</button>
+
+
+</div>
+
+
+
+
+
+
+
+<!-- Notification Settings -->
+
+
+<div class="settings-card">
+
+
+<h2>🔔 Notification Settings</h2>
+
+
+<label>
+
+<input type="checkbox" checked>
+
+ New Crime Alerts
+
+</label>
+
+
+<br><br>
+
+
+<label>
+
+<input type="checkbox" checked>
+
+ Evidence Updates
+
+</label>
+
+
+<br><br>
+
+
+<label>
+
+<input type="checkbox">
+
+ AI Analysis Reports
+
+</label>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- AI Model Settings -->
+
+
+<div class="settings-card">
+
+
+<h2>🤖 AI Model Settings</h2>
+
+
+<p>
+AI Crime Prediction Model
+</p>
+
+
+<select>
+
+<option>
+Enabled
+</option>
+
+
+<option>
+Disabled
+</option>
+
+
+</select>
+
+
+<br><br>
+
+
+<p>
+Face Recognition Module
+</p>
+
+
+<select>
+
+<option>
+Active
+</option>
+
+
+<option>
+Inactive
+</option>
+
+
+</select>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- Database Backup -->
+
+
+<div class="settings-card">
+
+
+<h2>💾 Database Backup</h2>
+
+
+<p>
+Last Backup:
+26-07-2026
+</p>
+
+
+<p>
+Database Status:
+🟢 Secure
+</p>
+
+
+<button onclick="backupData()">
+
+Create Backup
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<!-- Logout -->
+
+
+<div class="settings-card logout">
+
+
+<h2>🚪 Logout</h2>
+
+
+<button onclick="logout()">
+
+Logout
+
+</button>
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+<script>
+
+
+function backupData(){
+
+alert("Database Backup Created Successfully ✅");
+
+}
+
+
+
+function logout(){
+
+alert("Logged out Successfully ✅");
+
+window.location.href="dashboard.html";
+
+}
+
+
+
+</script>
+
+
+
+</body>
+
+</html>

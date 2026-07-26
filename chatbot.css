@@ -1,0 +1,101 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0b1f4d,#183a88,#2956c7);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    width:750px;
+    background:#f8fbff;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 15px 35px rgba(0,0,0,0.35);
+}
+
+.header{
+    background:#081a44;
+    color:white;
+    padding:22px;
+    text-align:center;
+    font-size:30px;
+    font-weight:bold;
+    letter-spacing:1px;
+}
+
+.chat-box{
+    height:470px;
+    padding:25px;
+    overflow-y:auto;
+    background:#eef4ff;
+}
+
+.bot{
+    background:#d9e9ff;
+    color:#111;
+    padding:15px 18px;
+    border-radius:15px;
+    width:70%;
+    margin-bottom:18px;
+    line-height:1.5;
+    box-shadow:0 3px 8px rgba(0,0,0,0.1);
+}
+
+.user{
+    background:#2956c7;
+    color:white;
+    padding:15px 18px;
+    border-radius:15px;
+    width:70%;
+    margin-left:auto;
+    margin-bottom:18px;
+    line-height:1.5;
+    box-shadow:0 3px 8px rgba(0,0,0,0.15);
+}
+
+.input-box{
+    display:flex;
+    align-items:center;
+    padding:18px;
+    background:white;
+    border-top:1px solid #dcdcdc;
+}
+
+.input-box input{
+    flex:1;
+    padding:14px;
+    border:2px solid #2956c7;
+    border-radius:10px;
+    font-size:16px;
+    outline:none;
+}
+
+.input-box input:focus{
+    border-color:#0b1f4d;
+}
+
+.input-box button{
+    margin-left:10px;
+    padding:14px 22px;
+    border:none;
+    background:#0b1f4d;
+    color:white;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:16px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.input-box button:hover{
+    background:#2956c7;
+    transform:scale(1.05);
+}

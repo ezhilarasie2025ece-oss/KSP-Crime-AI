@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KSP Crime AI System</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+
+<div class="login-box">
+
+    <h1>KSP Crime AI System</h1>
+
+    <p>Police Login</p>
+
+
+    <input 
+    type="text" 
+    id="username"
+    placeholder="Username">
+
+
+
+    <input 
+    type="password"
+    id="password"
+    placeholder="Password">
+
+
+
+    <button onclick="login()">
+        Login
+    </button>
+
+
+    <p id="error"></p>
+
+
+</div>
+
+
+
+
+
+<script>
+
+function login(){
+
+    let username = document.getElementById("username").value;
+
+    let password = document.getElementById("password").value;
+
+
+    if(username === "admin" && password === "ksp123"){
+
+        window.location.href = "dashboard.html";
+
+    }
+
+    else{
+
+        document.getElementById("error").innerHTML =
+        "Invalid Username or Password";
+
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>

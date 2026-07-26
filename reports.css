@@ -1,0 +1,308 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',Arial,sans-serif;
+}
+
+
+body{
+
+    background:#050b18;
+    color:white;
+    min-height:100vh;
+    padding:40px;
+
+}
+
+
+
+/* Main Container */
+
+.container{
+
+    max-width:1200px;
+    margin:auto;
+    background:#081426;
+    padding:35px;
+    border-radius:20px;
+    border:1px solid #1c477d;
+    box-shadow:0 0 25px rgba(0,120,255,0.2);
+
+}
+
+
+
+/* Heading */
+
+h1{
+
+    text-align:center;
+    color:#4da6ff;
+    font-size:34px;
+    letter-spacing:2px;
+    margin-bottom:15px;
+
+}
+
+
+
+.subtitle{
+
+    text-align:center;
+    color:#9fb4d8;
+    margin-bottom:35px;
+
+}
+
+
+
+/* Report Card */
+
+.report-card{
+
+    background:#0c1930;
+    padding:25px;
+    border-radius:18px;
+    border:1px solid #1c477d;
+    box-shadow:0 0 20px rgba(0,120,255,0.15);
+
+}
+
+
+
+/* Table */
+
+table{
+
+    width:100%;
+    border-collapse:collapse;
+
+}
+
+
+
+table th{
+
+    background:#12356b;
+    color:white;
+    padding:16px;
+    font-size:15px;
+
+}
+
+
+
+table td{
+
+    padding:15px;
+    text-align:center;
+    color:#d7e3f5;
+    border-bottom:1px solid #23466d;
+
+}
+
+
+
+table tr:hover{
+
+    background:#10294d;
+
+}
+
+
+
+
+
+/* Status Badge */
+
+.active{
+
+    background:#064d2b;
+    color:#00ff88;
+    padding:8px 15px;
+    border-radius:20px;
+    font-weight:bold;
+
+}
+
+
+
+.closed{
+
+    background:#12356b;
+    color:#4da6ff;
+    padding:8px 15px;
+    border-radius:20px;
+    font-weight:bold;
+
+}
+
+
+
+.investigation{
+
+    background:#5b3a00;
+    color:#ffc107;
+    padding:8px 15px;
+    border-radius:20px;
+    font-weight:bold;
+
+}
+
+
+
+
+/* Risk Level */
+
+.high{
+
+    background:#5b1010;
+    color:#ff7b7b;
+    padding:8px 15px;
+    border-radius:20px;
+    font-weight:bold;
+
+}
+
+
+
+
+
+/* Download Button */
+
+button{
+
+    padding:12px 22px;
+    background:#146cff;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:14px;
+    transition:0.3s;
+
+}
+
+
+
+button:hover{
+
+    background:#4da6ff;
+    transform:scale(1.05);
+
+}
+
+
+
+
+/* AI Report Analysis Box */
+
+
+.ai-box{
+
+    margin-top:30px;
+    background:#0c1930;
+    border:1px solid #1c477d;
+    padding:25px;
+    border-radius:18px;
+    box-shadow:0 0 20px rgba(0,120,255,0.15);
+
+}
+
+
+
+.ai-box h2{
+
+    color:#4da6ff;
+    margin-bottom:15px;
+
+}
+
+
+
+.ai-box p{
+
+    color:#c7d5eb;
+    line-height:1.8;
+
+}
+
+
+
+
+
+/* PDF Report Preview Card */
+
+.report-preview{
+
+    margin-top:30px;
+    display:flex;
+    gap:25px;
+    background:#0c1930;
+    padding:25px;
+    border-radius:18px;
+    border:1px solid #1c477d;
+
+}
+
+
+
+.report-preview img{
+
+    width:150px;
+    height:170px;
+    object-fit:cover;
+    border-radius:15px;
+    border:3px solid #1683ff;
+
+}
+
+
+
+.report-details h2{
+
+    color:#4da6ff;
+    margin-bottom:15px;
+
+}
+
+
+
+.report-details p{
+
+    margin:10px 0;
+    color:#d7e3f5;
+
+}
+
+
+
+
+
+/* Responsive */
+
+@media(max-width:900px){
+
+
+.container{
+
+    padding:20px;
+
+}
+
+
+table{
+
+    font-size:12px;
+
+}
+
+
+.report-preview{
+
+    flex-direction:column;
+
+}
+
+}

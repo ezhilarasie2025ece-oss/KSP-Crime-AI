@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KSP Crime AI - Evidence Management</title>
+
+<link rel="stylesheet" href="evidence.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>
+📂 KSP CRIME AI - EVIDENCE MANAGEMENT
+</h1>
+
+
+
+<div class="evidence-box">
+
+
+<h2>
+Upload Evidence
+</h2>
+
+
+
+<label>
+Case ID
+</label>
+
+<input 
+id="caseId"
+type="text"
+placeholder="Enter Case ID">
+
+
+
+
+
+<label>
+Criminal Name
+</label>
+
+
+<input 
+id="criminalName"
+type="text"
+placeholder="Enter Criminal Name">
+
+
+
+
+
+<label>
+Evidence Type
+</label>
+
+
+<select id="evidenceType">
+
+<option>CCTV Image</option>
+
+<option>Weapon</option>
+
+<option>Fingerprint</option>
+
+<option>Document</option>
+
+</select>
+
+
+
+
+
+<label>
+Upload File
+</label>
+
+
+<input 
+id="evidenceFile"
+type="file">
+
+
+
+
+
+<label>
+Status
+</label>
+
+
+<select id="status">
+
+<option>Verified</option>
+
+<option>Pending</option>
+
+<option>Under Investigation</option>
+
+</select>
+
+
+
+
+
+
+
+<button onclick="saveEvidence()">
+
+💾 Save Evidence
+
+</button>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="table-box">
+
+
+<h2>
+📁 Evidence Records
+</h2>
+
+
+
+<table id="evidenceTable">
+
+
+<tr>
+
+<th>Evidence ID</th>
+
+<th>Case ID</th>
+
+<th>Criminal</th>
+
+<th>Evidence Type</th>
+
+<th>File</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+
+
+</table>
+
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<script>
+
+
+
+function saveEvidence(){
+
+
+
+let caseId =
+document.getElementById("caseId").value;
+
+
+
+let criminal =
+document.getElementById("criminalName").value;
+
+
+
+let type =
+document.getElementById("evidenceType").value;
+
+
+
+let status =
+document.getElementById("status").value;
+
+
+
+let fileInput =
+document.getElementById("evidenceFile");
+
+
+
+let fileName =
+fileInput.files.length > 0 
+? fileInput.files[0].name 
+: "No File";
+
+
+
+
+
+if(caseId=="" || criminal=="")
+{
+
+alert("Please enter Case ID and Criminal Name");
+
+return;
+
+}
+
+
+
+
+
+
+let evidenceData = {
+
+
+id:
+"E"+Math.floor(Math.random()*9000+1000),
+
+
+caseId:caseId,
+
+
+criminal:criminal,
+
+
+type:type,
+
+
+file:fileName,
+
+
+status:status
+
+
+};
+
+
+
+
+
+
+
+let records = 
+JSON.parse(localStorage.getItem("evidenceRecords")) || [];
+
+
+
+records.push(evidenceData);
+
+
+
+localStorage.setItem(
+"evidenceRecords",
+JSON.stringify(records)
+);
+
+
+
+
+
+
+alert("Evidence Saved Successfully ✅");
+
+
+
+displayEvidence();
+
+
+
+}
+
+
+
+
+
+
+
+
+
+function displayEvidence(){
+
+
+
+let table =
+document.getElementById("evidenceTable");
+
+
+
+
+table.innerHTML = `
+
+<tr>
+
+<th>Evidence ID</th>
+
+<th>Case ID</th>
+
+<th>Criminal</th>
+
+<th>Evidence Type</th>
+
+<th>File</th>
+
+<th>Status</th>
+
+<th>Action</th>
+
+</tr>
+
+`;
+
+
+
+
+
+
+
+let records =
+JSON.parse(localStorage.getItem("evidenceRecords")) || [];
+
+
+
+
+
+
+
+records.forEach(function(item){
+
+
+
+let row =
+table.insertRow(-1);
+
+
+
+
+row.insertCell(0).innerHTML=item.id;
+
+
+row.insertCell(1).innerHTML=item.caseId;
+
+
+row.insertCell(2).innerHTML=item.criminal;
+
+
+row.insertCell(3).innerHTML=item.type;
+
+
+row.insertCell(4).innerHTML=item.file;
+
+
+row.insertCell(5).innerHTML=item.status;
+
+
+
+row.insertCell(6).innerHTML =
+
+`
+<button onclick="deleteEvidence('${item.id}')">
+
+❌ Delete
+
+</button>
+`;
+
+
+
+});
+
+
+
+}
+
+
+
+
+
+
+
+
+
+function deleteEvidence(id){
+
+
+
+let records =
+JSON.parse(localStorage.getItem("evidenceRecords")) || [];
+
+
+
+
+records =
+records.filter(function(item){
+
+
+return item.id !== id;
+
+
+});
+
+
+
+
+
+localStorage.setItem(
+
+"evidenceRecords",
+
+JSON.stringify(records)
+
+);
+
+
+
+
+
+alert("Evidence Deleted Successfully ❌");
+
+
+
+displayEvidence();
+
+
+
+}
+
+
+
+
+
+
+
+window.onload=function(){
+
+displayEvidence();
+
+}
+
+
+
+</script>
+
+
+
+
+</body>
+
+</html>

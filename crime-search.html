@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Crime Search</title>
+
+<link rel="stylesheet" href="crime-search.css">
+
+
+<style>
+
+.input-box{
+    position:relative;
+    display:inline-block;
+}
+
+
+#nameList{
+
+    position:absolute;
+
+    top:100%;
+
+    left:0;
+
+    width:220px;
+
+    background:white;
+
+    border:1px solid #ccc;
+
+    z-index:9999;
+
+}
+
+
+#nameList div{
+
+    padding:8px;
+
+    cursor:pointer;
+
+}
+
+
+#nameList div:hover{
+
+    background:#ddd;
+
+}
+
+</style>
+
+
+</head>
+
+
+
+<body>
+
+
+<div class="container">
+
+
+<h1>🔍 Crime Search</h1>
+
+
+
+<div class="search-box">
+
+
+
+<input 
+type="text"
+id="caseId"
+placeholder="Enter Case ID">
+
+
+
+
+
+<div class="input-box">
+
+<input 
+type="text"
+id="criminalName"
+placeholder="Enter Criminal Name"
+onkeyup="showNames()">
+
+
+
+<div id="nameList"></div>
+
+</div>
+
+
+
+
+
+
+<input 
+type="text"
+id="crimeType"
+placeholder="Crime Type">
+
+
+
+<input 
+type="text"
+id="district"
+placeholder="District">
+
+
+
+
+
+<select id="year">
+
+<option value="">Select Year</option>
+<option value="2026">2026</option>
+<option value="2025">2025</option>
+<option value="2024">2024</option>
+
+</select>
+
+
+
+
+
+<select id="status">
+
+<option value="">Select Status</option>
+<option value="Active">Active</option>
+<option value="Closed">Closed</option>
+<option value="Investigation">Investigation</option>
+
+</select>
+
+
+
+
+<button onclick="searchCrime()">
+
+Search Crime
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+<h2>Search Result</h2>
+
+
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>Case ID</th>
+<th>Criminal</th>
+<th>Crime</th>
+<th>District</th>
+<th>Year</th>
+<th>Status</th>
+
+</tr>
+
+</thead>
+
+
+
+<tbody id="resultTable">
+
+
+<tr>
+
+<td>1001</td>
+<td>Ramesh</td>
+<td>Robbery</td>
+<td>Bengaluru</td>
+<td>2026</td>
+<td>Active</td>
+
+</tr>
+
+
+
+<tr>
+
+<td>1002</td>
+<td>Rahul</td>
+<td>Fraud</td>
+<td>Mysuru</td>
+<td>2025</td>
+<td>Closed</td>
+
+</tr>
+
+
+
+<tr>
+
+<td>1003</td>
+<td>Mahesh</td>
+<td>Murder</td>
+<td>Hubli</td>
+<td>2024</td>
+<td>Investigation</td>
+
+</tr>
+
+
+</tbody>
+
+
+</table>
+
+
+
+</div>
+
+
+
+
+
+
+
+<script>
+
+
+function showNames(){
+
+
+let input = document.getElementById("criminalName");
+
+let list = document.getElementById("nameList");
+
+
+let value = input.value.toLowerCase();
+
+
+list.innerHTML="";
+
+
+
+let names=[
+
+"Ramesh",
+"Rahul",
+"Rajesh",
+"Suresh",
+"Mahesh"
+
+];
+
+
+
+if(value==""){
+
+return;
+
+}
+
+
+
+names.forEach(function(name){
+
+
+
+if(name.toLowerCase().startsWith(value)){
+
+
+
+let div=document.createElement("div");
+
+
+div.innerHTML=name;
+
+
+
+div.onclick=function(){
+
+
+input.value=name;
+
+list.innerHTML="";
+
+
+};
+
+
+
+list.appendChild(div);
+
+
+
+}
+
+
+
+});
+
+
+}
+
+
+
+
+
+
+function searchCrime(){
+
+
+let caseId =
+document.getElementById("caseId").value.toLowerCase();
+
+
+let name =
+document.getElementById("criminalName").value.toLowerCase();
+
+
+let crime =
+document.getElementById("crimeType").value.toLowerCase();
+
+
+let district =
+document.getElementById("district").value.toLowerCase();
+
+
+let year =
+document.getElementById("year").value.toLowerCase();
+
+
+let status =
+document.getElementById("status").value.toLowerCase();
+
+
+
+
+let rows=document.querySelectorAll("#resultTable tr");
+
+
+
+rows.forEach(function(row){
+
+
+let data=row.innerText.toLowerCase();
+
+
+
+if(
+
+data.includes(caseId) &&
+
+data.includes(name) &&
+
+data.includes(crime) &&
+
+data.includes(district) &&
+
+data.includes(year) &&
+
+data.includes(status)
+
+)
+
+{
+
+row.style.display="table-row";
+
+}
+
+else
+
+{
+
+row.style.display="none";
+
+}
+
+
+
+});
+
+
+
+}
+
+
+
+</script>
+
+
+
+</body>
+
+</html>
+

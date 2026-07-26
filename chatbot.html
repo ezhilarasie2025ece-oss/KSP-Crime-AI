@@ -1,0 +1,757 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KSP Crime AI Assistant</title>
+
+<link rel="stylesheet" href="chatbot.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<div class="header">
+
+🤖 KSP Crime AI Assistant
+
+</div>
+
+
+
+
+
+<div class="chat-box" id="chatBox">
+
+
+<div class="bot">
+
+Hello Officer 👮
+
+<br><br>
+
+How can I help you today?
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="input-box">
+
+
+<input 
+type="text"
+id="userInput"
+placeholder="Ask about any crime...">
+
+
+
+<button onclick="startListening()">
+
+🎤
+
+</button>
+
+
+
+<button onclick="sendMessage()">
+
+➤
+
+</button>
+
+
+
+</div>
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<script>
+
+
+function sendMessage(){
+
+
+
+let input =
+document.getElementById("userInput").value;
+
+
+
+if(input.trim()=="")
+{
+return;
+}
+
+
+
+let message =
+input.toLowerCase();
+
+
+
+let chatBox =
+document.getElementById("chatBox");
+
+
+
+
+
+// User Message
+
+
+chatBox.innerHTML +=
+
+`
+<div class="user">
+
+${input}
+
+</div>
+`;
+
+
+
+
+
+let reply="";
+
+
+
+
+
+
+// RAMESH
+
+
+if(message.includes("ramesh"))
+{
+
+
+reply=`
+
+<b>👤 Criminal Profile</b>
+
+<br><br>
+
+Name: Ramesh Kumar
+
+<br><br>
+
+Case ID: 1001
+
+<br><br>
+
+Crime: Robbery
+
+<br><br>
+
+District: Bengaluru
+
+<br><br>
+
+Age: 35 Years
+
+<br><br>
+
+Status: Active 🟢
+
+<br><br>
+
+Risk Level: HIGH ⚠️
+
+<br><br>
+
+Risk Score: 8.7/10
+
+`;
+
+}
+
+
+
+
+
+
+// RAHUL
+
+
+else if(message.includes("rahul"))
+{
+
+
+reply=`
+
+<b>👤 Criminal Profile</b>
+
+<br><br>
+
+Name: Rahul Sharma
+
+<br><br>
+
+Case ID: 1002
+
+<br><br>
+
+Crime: Fraud
+
+<br><br>
+
+District: Mysuru
+
+<br><br>
+
+Age: 32 Years
+
+<br><br>
+
+Status: Closed
+
+<br><br>
+
+Risk Level: MEDIUM 🟠
+
+`;
+
+}
+
+
+
+
+
+
+// MAHESH
+
+
+else if(message.includes("mahesh"))
+{
+
+
+reply=`
+
+<b>👤 Criminal Profile</b>
+
+<br><br>
+
+Name: Mahesh Kumar
+
+<br><br>
+
+Case ID: 1003
+
+<br><br>
+
+Crime: Murder
+
+<br><br>
+
+District: Hubli
+
+<br><br>
+
+Age: 40 Years
+
+<br><br>
+
+Status: Investigation
+
+<br><br>
+
+Risk Level: HIGH 🔴
+
+<br><br>
+
+Risk Score: 9.5/10
+
+`;
+
+}
+
+
+
+
+
+
+
+// MURDER CASES
+
+
+else if(message.includes("murder"))
+{
+
+
+reply=`
+
+<b>🔴 Murder Case Analysis</b>
+
+<br><br>
+
+Total Murder Cases: 48
+
+<br><br>
+
+Active Investigation: 12
+
+<br><br>
+
+Recent Location: Hubli
+
+<br><br>
+
+Main Suspect: Mahesh Kumar
+
+<br><br>
+
+Case ID: 1003
+
+<br><br>
+
+Status: Investigation
+
+<br><br>
+
+AI Recommendation:
+
+Continuous monitoring required.
+
+`;
+
+}
+
+
+
+
+
+
+
+// ROBBERY
+
+
+else if(message.includes("robbery"))
+{
+
+
+reply=`
+
+<b>🔍 Robbery Case Analysis</b>
+
+<br><br>
+
+Total Robbery Cases: 125
+
+<br><br>
+
+Location: Bengaluru
+
+<br><br>
+
+Active Cases: 25
+
+<br><br>
+
+High Risk Suspects: 10
+
+<br><br>
+
+Main Suspect:
+
+Ramesh Kumar
+
+<br><br>
+
+Risk Level: HIGH ⚠️
+
+`;
+
+}
+
+
+
+
+
+
+
+// FRAUD
+
+
+else if(message.includes("fraud"))
+{
+
+
+reply=`
+
+<b>🟠 Fraud Case Analysis</b>
+
+<br><br>
+
+Total Fraud Cases: 86
+
+<br><br>
+
+Location:
+
+Mysuru
+
+<br><br>
+
+Main Suspect:
+
+Rahul Sharma
+
+<br><br>
+
+Status:
+
+Closed
+
+`;
+
+}
+
+
+
+
+
+
+
+// THEFT
+
+
+else if(message.includes("theft"))
+{
+
+
+reply=`
+
+<b>🚗 Theft Case Analysis</b>
+
+<br><br>
+
+Total Theft Cases: 210
+
+<br><br>
+
+Active Cases: 45
+
+<br><br>
+
+Recent Area:
+
+Bengaluru
+
+<br><br>
+
+AI Suggestion:
+
+Increase surveillance.
+
+`;
+
+}
+
+
+
+
+
+
+
+// EVIDENCE
+
+
+else if(message.includes("evidence"))
+{
+
+
+reply=`
+
+<b>📂 Evidence Report</b>
+
+<br><br>
+
+Case ID: 1001
+
+<br><br>
+
+✔ CCTV Image
+
+<br>
+
+✔ Fingerprint
+
+<br>
+
+✔ Weapon Evidence
+
+<br><br>
+
+Status:
+
+Verified ✅
+
+`;
+
+}
+
+
+
+
+
+
+
+// HIGH RISK
+
+
+else if(message.includes("high risk"))
+{
+
+
+reply=`
+
+<b>⚠ High Risk Criminal List</b>
+
+<br><br>
+
+1. Mahesh Kumar
+
+<br>
+
+Crime: Murder
+
+<br>
+
+Score: 9.5/10
+
+<br><br>
+
+2. Ramesh Kumar
+
+<br>
+
+Crime: Robbery
+
+<br>
+
+Score: 8.7/10
+
+`;
+
+}
+
+
+
+
+
+
+// MISSING PERSON
+
+
+else if(message.includes("missing"))
+{
+
+
+reply=`
+
+<b>🔎 Missing Person Cases</b>
+
+<br><br>
+
+Total Missing Cases:
+
+32
+
+<br><br>
+
+Active Search:
+
+8
+
+<br><br>
+
+AI Tracking Enabled
+
+`;
+
+}
+
+
+
+
+
+
+
+else
+{
+
+
+reply=
+
+"Sorry Officer, I don't understand. Try asking about Ramesh, Rahul, Mahesh, Murder, Robbery, Fraud, Theft or Evidence.";
+
+}
+
+
+
+
+
+
+
+chatBox.innerHTML +=
+
+
+`
+
+<div class="bot">
+
+${reply}
+
+</div>
+
+`;
+
+
+
+
+
+document.getElementById("userInput").value="";
+
+
+
+chatBox.scrollTop =
+chatBox.scrollHeight;
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+// VOICE SEARCH
+
+
+function startListening(){
+
+
+
+if(!('webkitSpeechRecognition' in window))
+{
+
+alert("Voice not supported");
+
+return;
+
+}
+
+
+
+let recognition =
+new webkitSpeechRecognition();
+
+
+
+recognition.lang="en-US";
+
+
+
+recognition.start();
+
+
+
+recognition.onstart=function(){
+
+alert("🎤 Listening...");
+
+};
+
+
+
+
+recognition.onresult=function(event){
+
+
+let text =
+event.results[0][0].transcript;
+
+
+
+document.getElementById("userInput").value=text;
+
+
+
+sendMessage();
+
+
+};
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+// ENTER BUTTON
+
+
+document.getElementById("userInput")
+.addEventListener("keypress",function(e){
+
+
+if(e.key==="Enter")
+{
+
+sendMessage();
+
+}
+
+
+});
+
+
+
+</script>
+
+
+
+</body>
+
+</html>

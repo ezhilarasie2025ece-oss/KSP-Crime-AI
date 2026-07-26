@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KSP Crime AI - Criminal Network</title>
+
+
+<link rel="stylesheet" href="network.css">
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/cytoscape/3.26.0/cytoscape.min.js"></script>
+
+
+</head>
+
+
+
+<body>
+
+
+
+<div class="sidebar">
+
+
+<h2>
+🛡 KSP CRIME AI
+</h2>
+
+
+<p>
+Crime Intelligence System
+</p>
+
+
+
+<div class="menu">
+
+
+<a href="dashboard.html">
+🏠 Dashboard
+</a>
+
+
+<a href="criminal-profile.html">
+👤 Criminal Profile
+</a>
+
+
+<a href="evidence.html">
+📂 Evidence Management
+</a>
+
+
+<a href="reports.html">
+📄 Reports
+</a>
+
+
+<a href="statistics.html">
+📊 Statistics
+</a>
+
+
+<a class="active" href="criminal-network.html">
+🕸 Criminal Network
+</a>
+
+
+<a href="chatbot.html">
+🤖 AI Assistant
+</a>
+
+
+</div>
+
+
+
+<div class="footer">
+
+🛡 Protect. Serve. Analyze.
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="main">
+
+
+
+<div class="header">
+
+
+<h1>
+🕸 CRIMINAL NETWORK GRAPH
+</h1>
+
+
+<div class="profile">
+
+👮 Admin
+
+</div>
+
+
+</div>
+
+
+
+
+
+
+
+<div class="network-card">
+
+
+<h2>
+AI Based Criminal Relationship Analysis
+</h2>
+
+
+<p>
+
+Network connections detected using crime records, location and evidence.
+
+</p>
+
+
+
+<div id="network"></div>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="analysis-box">
+
+
+<h2>
+🤖 AI Network Analysis
+</h2>
+
+
+<p>
+🔹 Ramesh and Rahul have 85% relationship probability.
+</p>
+
+
+<p>
+🔹 Shared Bengaluru crime location detected.
+</p>
+
+
+<p>
+🔹 Mahesh linked through evidence investigation.
+</p>
+
+
+</div>
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+
+<script>
+
+
+
+let cy = cytoscape({
+
+
+
+container:
+document.getElementById("network"),
+
+
+
+
+
+
+elements:[
+
+
+
+
+// Criminal Nodes
+
+
+{
+data:{
+id:"Ramesh",
+label:"Ramesh Kumar\nHIGH RISK"
+}
+},
+
+
+
+
+{
+data:{
+id:"Rahul",
+label:"Rahul Sharma\nMEDIUM RISK"
+}
+},
+
+
+
+
+
+{
+data:{
+id:"Mahesh",
+label:"Mahesh Kumar\nHIGH RISK"
+}
+},
+
+
+
+
+
+// Connections
+
+
+{
+data:{
+source:"Ramesh",
+target:"Rahul",
+label:"Same Location"
+}
+},
+
+
+
+
+
+{
+data:{
+source:"Ramesh",
+target:"Mahesh",
+label:"Evidence Link"
+}
+},
+
+
+
+
+
+{
+data:{
+source:"Rahul",
+target:"Mahesh",
+label:"Crime Network"
+}
+}
+
+
+
+
+
+],
+
+
+
+
+
+
+
+
+style:[
+
+
+
+
+{
+selector:"node",
+
+
+style:{
+
+
+"background-color":"#146cff",
+
+"label":"data(label)",
+
+"color":"white",
+
+"text-valign":"center",
+
+"text-halign":"center",
+
+"font-size":"12px",
+
+"width":100,
+
+"height":100,
+
+"text-wrap":"wrap"
+
+
+}
+
+
+},
+
+
+
+
+
+{
+selector:"node[id='Mahesh']",
+
+
+style:{
+
+
+"background-color":"red"
+
+
+}
+
+
+},
+
+
+
+
+
+{
+selector:"node[id='Ramesh']",
+
+
+style:{
+
+
+"background-color":"red"
+
+
+}
+
+
+},
+
+
+
+
+
+
+{
+selector:"node[id='Rahul']",
+
+
+style:{
+
+
+"background-color":"orange"
+
+
+}
+
+
+},
+
+
+
+
+
+
+
+{
+selector:"edge",
+
+
+style:{
+
+
+"width":3,
+
+"line-color":"#4da6ff",
+
+"label":"data(label)",
+
+"color":"white",
+
+"font-size":"10px",
+
+"text-background-color":"#081426",
+
+"text-background-opacity":1
+
+
+}
+
+
+}
+
+
+
+
+
+],
+
+
+
+
+
+
+
+layout:{
+
+
+name:"cose"
+
+
+}
+
+
+
+
+
+
+});
+
+
+
+
+
+
+
+
+// Click Node
+
+
+
+cy.on('tap','node',function(event){
+
+
+let node = event.target.data();
+
+
+alert(
+
+"Criminal : "+node.label+
+
+"\n\nAI Analysis Available"
+
+);
+
+
+});
+
+
+
+
+
+
+</script>
+
+
+
+
+
+
+
+</body>
+
+
+</html>

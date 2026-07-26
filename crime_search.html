@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>KSP Crime AI - Crime Search</title>
+
+<link rel="stylesheet" href="crime-search.css">
+
+</head>
+
+
+<body>
+
+
+<div class="container">
+
+
+<div class="search-header">
+
+
+<h1>
+🔍 AI POWERED CRIME INTELLIGENCE SEARCH
+</h1>
+
+
+<p>
+Advanced Criminal Database Analysis System
+</p>
+
+
+<span>
+Search and identify criminal records using AI based investigation tools
+</span>
+
+
+</div>
+
+
+
+
+
+<div class="search-card">
+
+
+
+<div class="input-box">
+
+<label>🆔 Case ID</label>
+
+<input 
+id="caseId" 
+type="text" 
+placeholder="Enter Case ID">
+
+</div>
+
+
+
+
+
+<div class="input-box">
+
+<label>👤 Criminal Name</label>
+
+<input 
+id="criminalName" 
+type="text" 
+placeholder="Enter Criminal Name">
+
+</div>
+
+
+
+
+
+<div class="input-box">
+
+<label>⚖ Crime Type</label>
+
+<input 
+id="crimeType" 
+type="text" 
+placeholder="Enter Crime Type">
+
+</div>
+
+
+
+
+
+<div class="input-box">
+
+<label>📍 District</label>
+
+<input 
+id="district" 
+type="text" 
+placeholder="Enter District">
+
+</div>
+
+
+
+
+
+<div class="input-box">
+
+<label>📅 Year</label>
+
+
+<select id="year">
+
+<option value="">
+Select Year
+</option>
+
+<option>2026</option>
+
+<option>2025</option>
+
+<option>2024</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+<div class="input-box">
+
+<label>🚦 Status</label>
+
+
+<select id="status">
+
+
+<option value="">
+Select Status
+</option>
+
+
+<option>
+Active
+</option>
+
+
+<option>
+Closed
+</option>
+
+
+<option>
+Investigation
+</option>
+
+
+</select>
+
+
+</div>
+
+
+
+
+
+<button onclick="searchCrime()">
+
+🔎 SEARCH CRIME
+
+</button>
+
+
+
+</div>
+
+
+
+
+
+
+
+<div class="table-box">
+
+
+<h2>
+📁 Crime Records
+</h2>
+
+
+
+
+<table id="crimeTable">
+
+
+<tr>
+
+<th>Case ID</th>
+<th>Criminal</th>
+<th>Crime</th>
+<th>District</th>
+<th>Year</th>
+<th>Status</th>
+<th>Risk</th>
+
+</tr>
+
+
+
+
+<tr>
+
+<td>1001</td>
+
+<td>Ramesh Kumar</td>
+
+<td>Robbery</td>
+
+<td>Bengaluru</td>
+
+<td>2026</td>
+
+<td>Active</td>
+
+<td>HIGH</td>
+
+</tr>
+
+
+
+
+
+<tr>
+
+<td>1002</td>
+
+<td>Rahul</td>
+
+<td>Fraud</td>
+
+<td>Mysuru</td>
+
+<td>2025</td>
+
+<td>Closed</td>
+
+<td>Medium</td>
+
+</tr>
+
+
+
+
+
+
+<tr>
+
+<td>1003</td>
+
+<td>Mahesh</td>
+
+<td>Murder</td>
+
+<td>Hubli</td>
+
+<td>2024</td>
+
+<td>Investigation</td>
+
+<td>HIGH</td>
+
+</tr>
+
+
+
+</table>
+
+
+</div>
+
+
+
+
+
+
+
+
+<div class="ai-box">
+
+
+<h2>
+🤖 AI Crime Analysis
+</h2>
+
+
+<p>
+AI detected crime patterns and recommends monitoring high risk criminals.
+</p>
+
+
+</div>
+
+
+
+
+
+
+</div>
+
+
+
+
+
+
+
+
+<script>
+
+
+function searchCrime(){
+
+
+
+let caseId =
+document.getElementById("caseId").value.toLowerCase();
+
+
+
+let name =
+document.getElementById("criminalName").value.toLowerCase();
+
+
+
+let crime =
+document.getElementById("crimeType").value.toLowerCase();
+
+
+
+let district =
+document.getElementById("district").value.toLowerCase();
+
+
+
+let year =
+document.getElementById("year").value.toLowerCase();
+
+
+
+let status =
+document.getElementById("status").value.toLowerCase();
+
+
+
+
+
+let rows =
+document.querySelectorAll("#crimeTable tr");
+
+
+
+
+rows.forEach(function(row,index){
+
+
+if(index==0)
+return;
+
+
+
+let data =
+row.innerText.toLowerCase();
+
+
+
+
+if(
+
+data.includes(caseId) &&
+
+data.includes(name) &&
+
+data.includes(crime) &&
+
+data.includes(district) &&
+
+data.includes(year) &&
+
+data.includes(status)
+
+)
+
+
+{
+
+
+row.style.display="table-row";
+
+
+}
+
+
+else{
+
+
+row.style.display="none";
+
+
+}
+
+
+
+});
+
+
+
+}
+
+
+
+</script>
+
+
+
+</body>
+
+</html>

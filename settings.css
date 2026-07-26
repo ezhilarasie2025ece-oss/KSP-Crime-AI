@@ -1,0 +1,203 @@
+body {
+
+    font-family: Arial, sans-serif;
+
+    background: #eef2f7;
+
+    margin: 0;
+
+    color: #333;
+
+}
+
+
+
+/* Main Container */
+
+.container {
+
+    padding: 40px;
+
+}
+
+
+
+/* Page Heading */
+
+h1 {
+
+    color: #001f3f;
+
+    text-align: center;
+
+    font-size: 32px;
+
+    margin-bottom: 30px;
+
+}
+
+
+
+/* Settings Cards */
+
+.settings-card {
+
+    background: white;
+
+    padding: 25px;
+
+    margin: 20px auto;
+
+    max-width: 700px;
+
+    border-radius: 15px;
+
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.15);
+
+    border-left: 6px solid #001f3f;
+
+}
+
+
+
+/* Card Heading */
+
+.settings-card h2 {
+
+    color: #001f3f;
+
+    margin-bottom: 15px;
+
+}
+
+
+
+/* Text */
+
+.settings-card p {
+
+    font-size: 16px;
+
+    line-height: 1.6;
+
+}
+
+
+
+
+
+/* Input Fields */
+
+input, select {
+
+    width: 90%;
+
+    padding: 12px;
+
+    margin: 8px 0;
+
+    border-radius: 8px;
+
+    border: 1px;
+
+    font-size: 15px;
+
+}
+
+
+
+
+
+/* Checkbox */
+
+input[type="checkbox"] {
+
+    width: auto;
+
+    margin-right: 10px;
+
+}
+
+
+
+
+
+/* Buttons */
+
+button {
+
+    background: #001f3f;
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 25px;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-weight: bold;
+
+    margin-top: 10px;
+
+}
+
+
+
+button:hover {
+
+    background: navy;
+
+}
+
+
+
+
+
+/* AI / Database Status */
+
+.status {
+
+    color: green;
+
+    font-weight: bold;
+
+}
+
+
+
+
+
+/* Logout Section */
+
+.logout {
+
+    border-left: 6px solid red;
+
+}
+
+
+
+.logout h2 {
+
+    color: red;
+
+}
+
+
+
+.logout button {
+
+    background: #b30000;
+
+}
+
+
+
+.logout button:hover {
+
+    background: #800000;
+
+}
